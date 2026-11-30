@@ -1,0 +1,23 @@
+body{
+    font-family: arial,sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    margin: 0;
+    padding: 20px;
+}
+h1{
+    color:#0b7a6e ;
+}   
+.cards{
+    display: flex;
+    gap:16px;
+    flex-wrap: wrap;
+
+}
+.card{
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    flex: 1;
+    min-width: 200px;
+}
